@@ -28,5 +28,8 @@ Fabric client mod for Minecraft 26.3, made for Hypixel SkyBlock.
 
 The code is in `src/main/java/autofarmer`.
 
+## Credits
+The Dwarven Mines walking points in `src/main/resources/assets/autofarmer/mines.json` come from [MightyMiner](https://github.com/JellyLabScripts/MightyMiner) by JellyLab (Tama, Osama, Nima0908, Mr. Shadow, Nathan). AutoFarmer is not made or endorsed by them.
+
 ## License
-CC0-1.0: you can change it and share it freely.
+CC0-1.0: you can change it and share it freely. This does not cover `mines.json`, which belongs to the MightyMiner authors.
