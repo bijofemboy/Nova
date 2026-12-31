@@ -1,0 +1,32 @@
+# AutoFarmer
+
+Fabric client mod for Minecraft 26.3, made for Hypixel SkyBlock.
+
+> ⚠️ Macros are against Hypixel's rules and can get you banned. Use at your own risk.
+
+## What it does
+- ⛏️ **Commissions** - does your Dwarven Mines commissions and claims them
+- 🌾 **Farming** - farms your crops row by row, then warps back and starts again
+- 🎆 **Bats** - launches a bat firework, swaps hub, repeats
+- ⚔️ **Hunt** - finds and kills the mob you pick
+- 🗺️ **Waypoints** - walks your route and fights on the way
+- 🎣 **Fishing** - reels in and casts again
+
+**Extras**
+- 🎒 Inventory overlay on your screen
+- 🔔 Pings you when your Trick or Treat Bag is full
+
+## Install
+1. Install Fabric for Minecraft 26.3 (needs Java 25) and Fabric API.
+2. Download the jar from **Releases** and put it in your `mods` folder.
+3. Type `/autofarmer` in the game to open the menu.
+
+## Build it yourself
+1. Install Java 25.
+2. Run `build.bat` on Windows, or `./gradlew build` on Mac and Linux.
+3. The mod is `build/libs/autofarmer-2.1.0.jar`.
+
+The code is in `src/main/java/autofarmer`.
+
+## License
+CC0-1.0: you can change it and share it freely.
