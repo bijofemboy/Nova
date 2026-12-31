@@ -12,5 +12,5 @@ jobs:
       - run: sh ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
-          name: autofarmer-jar
+          name: nova-jar
           path: build/libs/
